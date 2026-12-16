@@ -7,7 +7,7 @@ def prepare_data(mnist_data, bhmsds_data):
 
     (x_train, y_train), (x_test, y_test) = mnist_data
 
-    images, labels = bhmsds_data
+    images, labels, target_classes = bhmsds_data
 
     x_train = x_train.astype(np.float32) / 255
     x_test = x_test.astype(np.float32) / 255
@@ -20,7 +20,8 @@ def prepare_data(mnist_data, bhmsds_data):
             images,
             labels,
             test_size=0.2,
-            stratify=labels
+            stratify=labels,
+            random_state=42
         )
     )
 
@@ -29,7 +30,8 @@ def prepare_data(mnist_data, bhmsds_data):
             images_temp,
             labels_temp,
             test_size=0.5,
-            stratify=labels_temp
+            stratify=labels_temp,
+            random_state=42
         )
     )
 
@@ -38,7 +40,8 @@ def prepare_data(mnist_data, bhmsds_data):
             x_train,
             y_train,
             test_size=0.1,
-            stratify=y_train
+            stratify=y_train,
+            random_state=42
         )
     )
 

@@ -1,6 +1,7 @@
-from src.data_loader import load_bhmsds
-import numpy as np
+from src.classifier import build_model
 
+model = build_model()
 
-x, y, classes = load_bhmsds()
-print(dict(zip(*np.unique(y, return_counts=True))))
+model.summary()
+
+print("Количество выходов:", model.output_shape[-1])
