@@ -1,0 +1,10 @@
+{
+    "train_accuracy": 0.9967176914215088,
+    "train_loss": 0.008761483244597912,
+    "val_accuracy": 0.9909090995788574,
+    "val_loss": 0.038491394370794296,
+    "mnist_test_accuracy": 0.9901000261306763,
+    "mnist_test_loss": 0.03483770415186882,
+    "bhmsds_test_accuracy": 0.996666669845581,
+    "bhmsds_test_loss": 0.01278377790004015
+}
